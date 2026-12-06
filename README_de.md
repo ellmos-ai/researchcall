@@ -5,9 +5,9 @@
 [![Organization: ellmos-ai](https://img.shields.io/badge/Organisation-ellmos--ai-6366f1?style=flat&logo=github&logoColor=white)](https://github.com/ellmos-ai)
 [![Ecosystem: open-bricks](https://img.shields.io/badge/%C3%96kosystem-open--bricks-blue?style=flat)](https://github.com/open-bricks)
 [![Python: 3.11+](https://img.shields.io/badge/Python-3.11+-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/)
-[![Architektur: Trockenlauf--Zuerst](https://img.shields.io/badge/Architektur-Trockenlauf--Zuerst-teal?style=flat)](SPEC.md)
+[![Architektur: Trockenlauf--Zuerst](https://img.shields.io/badge/Architektur-Trockenlauf--Zuerst-teal?style=flat)](#methodischer-vertrag)
 [![Pipeline: 8 Gated Stationen](https://img.shields.io/badge/Pipeline-8%20Gated%20Stationen-purple?style=flat)](pipeline/)
-[![Tests: 293 bestanden](https://img.shields.io/badge/Tests-293%20bestanden-success?style=flat&logo=pytest&logoColor=white)](tests/)
+[![Tests: 294 bestanden](https://img.shields.io/badge/Tests-294%20bestanden-success?style=flat&logo=pytest&logoColor=white)](tests/)
 [![LLM-Kontext](https://img.shields.io/badge/LLM--Kontext-llms.txt-orange?style=flat)](llms.txt)
 
 **[English](README.md) · Deutsch**

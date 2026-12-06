@@ -63,7 +63,6 @@ before the next opens:
 
 - `README.md`: English public documentation & getting started
 - `README_de.md`: German public documentation
-- `SPEC.md`: Methodological specifications and design rationale
 - `DATA-FLOW.md`: Complete data-flow audit and storage boundary inventory
 - `AI-ACT-STATEMENT.md`: EU AI Act compliance analysis and transparency notes
 - `pipeline/SKILL.md`: Natural-language agent procedure and station router

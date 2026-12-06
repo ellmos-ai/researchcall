@@ -36,3 +36,8 @@ where = ["src"]
 [tool.setuptools.package-data]
 researchcall = ["fixtures/*.json"]
 "researchcall.web" = ["locales/*.json", "static/*.js"]
+
+# src/researchcall/web/test_mode.py is application code, not a test module.
+# Without this, a bare `pytest` collects it because of its file name.
+[tool.pytest.ini_options]
+testpaths = ["tests"]
