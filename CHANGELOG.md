@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Fixed
+- `pytest` no longer fails during collection without the optional `web` extra. `researchcall.web` loads `app` (FastAPI) only when `create_app` or `main` is requested, so `tests/test_web.py` is skipped as intended.
+- A bare `pytest` no longer collects the application module `src/researchcall/web/test_mode.py` (`testpaths = ["tests"]`).
+- The architecture badge in `README.md` and `README_de.md` and the file list in `llms.txt` no longer point to `SPEC.md`, which is not part of the public tree.
+
 ## [0.1.0] - 2026-08-14
 
 ### Added
