@@ -564,3 +564,7 @@ Antwort jenseits der Fixtures, ob REST und MCP ein gemeinsames Kontingent teilen
 CI, Veröffentlichung und jede aufsichtsrechtliche Freigabe. **Die Testsuite dieses Repositorys
 führt keinen echten Anruf durch.** Wörtlich ausgeführte Befehle und Ausgaben stehen in
 `EVIDENCE.md`.
+
+## Lizenz
+
+MIT-Lizenz. Siehe [`LICENSE`](LICENSE).
